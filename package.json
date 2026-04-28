@@ -1,0 +1,14 @@
+{
+  "name": "smart-food-redistribution-system",
+  "version": "1.0.0",
+  "description": "Smart Food Waste Redistribution System - Local Development Setup",
+  "scripts": {
+    "install:all": "npm install --prefix frontend && pip install -r requirements.txt",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "uvicorn backend.main:app --reload",
+    "dev": "echo \"Please run 'npm run dev:frontend' and 'npm run dev:backend' in separate terminals.\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
